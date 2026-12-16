@@ -1,0 +1,4 @@
+.ruff_cache/
+.ropeproject/
+.DS_Store
+VR_Snapshot_*.txt

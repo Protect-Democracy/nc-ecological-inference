@@ -1,7 +1,8 @@
 # /// script
-# requires-python = ">=3.12"
+# requires-python = ">=3.12,<3.13"
 # dependencies = [
 #     "numpy",
+#     "pandas",
 #     "pyei==1.1.1",
 #     "pymc==5.16.2",
 # ]
